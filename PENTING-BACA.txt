@@ -1,0 +1,28 @@
+WAJIB UPLOAD FOLDER INI KE HOSTING
+==================================
+
+Agar foto muncul di website, folder "images" HARUS ikut di-upload
+bersama file HTML (index.html, styles.css, dll).
+
+Struktur di hosting harus seperti ini:
+
+  index.html
+  styles.css
+  script.js
+  latar-belakang.html
+  (file html lainnya...)
+  images/
+    bab-01.jpg
+    bab-02.jpg
+    bab-03.jpg
+    bab-04.jpg
+    bab-05.webp
+    bab-06.jpg
+    bab-07.jpg
+
+Jangan hanya upload file .html saja.
+
+Jika pakai GitHub Pages: pastikan folder images ikut di-commit dan push.
+
+Jika pakai Netlify/drag-drop: zip seluruh folder proyek lalu upload,
+atau upload manual folder images ke root website.
